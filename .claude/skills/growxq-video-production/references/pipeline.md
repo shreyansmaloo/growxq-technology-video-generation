@@ -9,7 +9,7 @@ Roles map to sub-agents when you use them: scriptwriter/research, capture and as
 | 3 | Script | Voice-ready script by scene, `humanizer` applied, one beat per sentence, pauses between sentences only. | |
 | 4 | Storyboard | Table: time, visual, real or drawn, motion idea, skill that drives it. Total time = voice length. 3 improvements over the reference and the previous film. | |
 | 5 | **Pre-go package, in chat** | Hooks, story shape, timed script, storyboard table, sourced facts, open needs (accounts, plan, budget), proposed theme/accent. State plainly that nothing generates until GO. | **STOP: owner GO** |
-| 6 | Voice | House voice Smallest.ai `reva` unless the owner names one (do not ask). One generation, sentence by sentence. The voice is never stretched; `scripts/qa/voice-pace.mjs` must pass. Check every boundary. Stills of every scene for approval before the full render. | owner approves stills |
+| 6 | Voice | House voice Smallest.ai `reva` unless the owner names one (do not ask). One generation, sentence by sentence. The voice is at one pace for the whole film (0.9); `scripts/qa/voice-pace.mjs` must pass. Check every boundary. Stills of every scene for approval before the full render. | owner approves stills |
 | 7 | Assets and captures | Real recordings (one continuous take per screen scene), licensed assets, `LICENSES.md`. | |
 | 8 | Scenes + assembly | Remotion per-scene compositions, a mix of scene changes (rules section 5), captions overlay. Parts first. | |
 | 9 | Sound and mix | earshot SFX on impact frames, synthesised music, -14 LUFS voice, music about 24 dB under, peak below -1 dB. | |

@@ -47,7 +47,7 @@ const Pointer: React.FC<{ s: Shot; sec: number }> = ({ s, sec }) => {
 export const Win: React.FC<{ n: number; out?: number; children?: React.ReactNode }> = ({ n, out, children }) => {
   const sec = useCurrentFrame() / 30;
   const list = SHOTS[`scene${n}`];
-  const s = [...list].reverse().find((q) => Math.round(sec * 30) >= Math.round(q.at * 30)) ?? list[0];
+  const s = [...list].reverse().find((q) => Math.floor(sec * 30 + 1e-6) >= Math.round(q.at * 30)) ?? list[0];
   const q = out === undefined ? 0 : interpolate(sec, [out, out + 0.3], [0, 1], clamp);
   if (q >= 1) return null;
   return (
@@ -62,7 +62,7 @@ export const Win: React.FC<{ n: number; out?: number; children?: React.ReactNode
 /** Green marker in recording pixels (x, y, w, h) of the shot on screen at second `at`; wipes on, leaves at `until`. */
 export const Mark: React.FC<{ n: number; at: number; until: number; r: number[]; fill?: boolean }> = ({ n, at, until, r, fill = true }) => {
   const t = useT(), sec = useCurrentFrame() / 30;
-  if (sec < at || sec >= until) return null;
+  if (sec < at || Math.floor(sec * 30 + 1e-6) >= Math.round(until * 30)) return null; // whole frames, as the video shows them
   const s = [...SHOTS[`scene${n}`]].reverse().find((q) => at >= q.at - 0.01)!;
   const k = WIN.w / s.view[2];
   return <div style={{ position: 'absolute', left: (r[0] - s.view[0]) * k, top: (r[1] - s.view[1]) * k, width: r[2] * k * t(at, 0.45), height: r[3] * k, boxSizing: 'border-box', borderRadius: 10, border: `3px solid ${C.green}`, background: fill ? 'rgba(0,166,130,0.08)' : 'transparent' }} />;

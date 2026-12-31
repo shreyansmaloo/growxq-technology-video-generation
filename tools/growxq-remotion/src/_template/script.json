@@ -1,7 +1,7 @@
 {
   "provider": "smallest",
   "voice": "reva",
-  "speed": 0.9,
+  "speed": 0.88, "pace": 0.9,
   "scenes": [
     { "gap": [0.5, 0.6], "sentences": ["Hook: a familiar problem in plain words.", "One belief-breaking line that makes the viewer lean in.", "Then the turn: it does not have to be this way."] },
     { "gap": [0.6], "sentences": ["What it is, in everyday language.", "What is different from what you know."] },

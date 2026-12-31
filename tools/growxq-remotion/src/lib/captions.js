@@ -23,7 +23,7 @@ export function splitCaption(txt, MAX = 44) {
     rest = rest.slice(best);
   }
   chunks.push(rest.join(' '));
-  return chunks;
+  return chunks.flatMap((c) => (c.length > MAX && c.includes(' ') ? splitCaption(c, MAX) : [c])); // no piece may stay over the limit
 }
 
 /** Time each chunk by its share of the sentence length. Returns [start, end, text][] relative to scene voice start. */

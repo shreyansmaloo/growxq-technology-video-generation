@@ -3,117 +3,143 @@
   "voice": "reva",
   "model": "lightning_v3.1_pro",
   "speed": 0.88,
+  "pace": 0.9,
   "scenes": [
     {
       "gap": [
+        0.1,
         0.5,
-        0.5,
+        0.4,
         0.4
       ],
       "sentences": [
-        "Typing is slower than we think.",
-        "Your thoughts run ahead, while your fingers try to catch up.",
-        "We learned AI tools and automation to save time, but never noticed how much time typing takes.",
-        "Talking keeps up with your thinking, and that's where Claude's new quick write comes in."
+        "We talk faster than we type.",
+        "So why not talk while the AI does the typing for us?",
+        "Right now, a client's waiting for your reply about her GST notice.",
+        "You already know what to tell her.",
+        "So let's say it, check it, and send."
       ]
     },
     {
       "gap": [
+        0.4,
         0.4
       ],
       "sentences": [
-        "Quick write is part of the Claude desktop app.",
-        "Hold one key, talk, and clean text lands where your cursor is, in most apps, like your email or a document."
-      ]
-    },
-    {
-      "gap": [
-        0.4
-      ],
-      "sentences": [
-        "Turn it on in Settings, Desktop app, Quick write, and switch on Dictate anywhere.",
-        "A Mac will also ask for Accessibility and Microphone access."
+        "Claude is an AI assistant, and its computer app now has a feature called quick write.",
+        "Hold down a key, talk, and your words are typed where your cursor is, in almost any app.",
+        "It can also rewrite your text when you ask."
       ]
     },
     {
       "gap": [
         0.4,
         0.4,
+        0.4,
+        0.4,
         0.4
       ],
       "sentences": [
-        "On a Mac, hold Right Command to talk.",
-        "Add Right Option to ask Claude to write for you.",
-        "Right Option alone lets you type your request instead.",
-        "The Windows keys are on screen."
+        "Let's reply to our client, Meera, from Shah Textiles.",
+        "We'll say this, and change our mind halfway.",
+        "I'll send you a draft in fifteen days, actually, make it ten days.",
+        "Ordinary voice typing usually writes down every word of that.",
+        "Now let's say exactly the same thing with quick write.",
+        "Claude can tidy that up, so only ten days goes into the reply."
       ]
     },
     {
       "gap": [
+        0.4,
+        0.4,
+        0.5,
+        0.6,
+        0.4
+      ],
+      "sentences": [
+        "Here's how to turn it on.",
+        "In the Claude app, click your name, then Settings.",
+        "Search for quick write, open it, and switch on Dictate anywhere.",
+        "Read the notice, then click Got it.",
+        "A Mac also asks for Microphone and Accessibility access, to hear you and type for you.",
+        "Then click where you want to type, hold the Right Command key, and just talk."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
         0.4,
         0.6,
-        0.4,
-        0.4,
-        0.4
+        0.7
       ],
       "sentences": [
-        "Picture a client, Meera from Shah Textiles, who has emailed about her GST notice.",
-        "Click into your reply, hold Right Command, and talk the way you think.",
-        "Get a word wrong, add an um, then say fifteen days and change your mind to ten.",
-        "Let go.",
-        "The grammar is fixed, the um is gone, and only the ten days are kept.",
-        "It tidies the sentence, so it reads as if you had typed it with care."
+        "Next, we ask Meera for the invoice, but the line sounds blunt.",
+        "Highlight it, and hold Right Command and Right Option.",
+        "Now ask Claude to make it a little more polite.",
+        "You'll see the new version first, and if you're happy, click Replace.",
+        "If the text you highlight has bold or links, you'll need to add them again."
       ]
     },
     {
       "gap": [
+        0.35,
         0.4,
-        0.4
-      ],
-      "sentences": [
-        "The last line still sounds blunt.",
-        "Select it, hold Right Command and Right Option, and say, make it polite and short.",
-        "It is rewritten in place."
-      ]
-    },
-    {
-      "gap": [
-        0.4,
-        0.4
+        0.9,
+        0.7
       ],
       "sentences": [
         "Can't talk out loud?",
-        "Select a clause in her engagement letter, hold Right Option, and type the words shorter, same meaning.",
-        "Then check it, because wording help isn't legal review."
-      ]
-    },
-    {
-      "gap": [],
-      "sentences": [
-        "It works the same for file notes, invoice reminders and budget commentary."
+        "Hold Right Option on its own, and type your request instead.",
+        "Add a friendly closing line.",
+        "Claude may ask to read the window first, so it can match what's there.",
+        "Then it writes the closing, without you saying a word."
       ]
     },
     {
       "gap": [
         0.4,
-        0.4,
+        0.35
+      ],
+      "sentences": [
+        "Here are all three jobs on one card, for Mac and Windows.",
+        "Hold the keys down.",
+        "You can change them in Settings."
+      ]
+    },
+    {
+      "gap": [
         0.4
       ],
       "sentences": [
-        "Before you send, read every name and amount.",
-        "What you say, and any text you select, is sent to Claude to be processed.",
-        "Your audio isn't stored, and your requests sit in a quick write list you can delete in Settings, Privacy.",
-        "So keep client details within your firm's policy."
+        "Before you send it, read every name, amount and date, because Claude can get things wrong.",
+        "In this reply, that's Meera, the forty-eight thousand six hundred rupees, and the ten days."
       ]
     },
     {
       "gap": [
         0.4,
+        0.4,
+        0.4,
+        0.45
+      ],
+      "sentences": [
+        "Quick write listens only while you hold the key, but it can pick up people nearby.",
+        "Your words, and any text you select, go to Claude, but the sound isn't stored.",
+        "Claude also saves your requests and tidied text in a list.",
+        "You can delete it, but Claude keeps a record for a while.",
+        "So follow your firm's rules on client information."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45,
         0.6
       ],
       "sentences": [
-        "That key was always on your keyboard.",
-        "Now it types your client replies as you talk, and you do the final read.",
+        "Now you can press send.",
+        "You had the answer all along, and now Meera has it too.",
+        "Next, try it on a file note or a payment reminder.",
         "Follow GrowXQ for the next lesson."
       ]
     }

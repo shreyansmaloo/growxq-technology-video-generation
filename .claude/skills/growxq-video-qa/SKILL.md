@@ -22,7 +22,7 @@ node "tools/growxq-remotion/scripts/qa/contact-sheet.mjs" "<final.mp4>" <outDir>
 ```
 Produces a 15-frame contact sheet and full-size cut-out and cut-in frames at every scene boundary. Open them at full size (the `Read` tool shows images) and check, writing a finding for each:
 - every storyboard shot exists, runtime matches;
-- `node scripts/qa/voice-pace.mjs <slug>` passes: no sentence stretched or dragging, one even pace from part to part (blocking; also run inside `verify.mjs`);
+- `node scripts/qa/voice-pace.mjs <slug>` passes: every sentence at the film's one pace, none dragging, even from part to part (blocking; also run inside `verify.mjs`);
 - **cut-in and cut-out frames** of every shot and every camera hold (55% keyframes miss problems at shot ends);
 - narrated objects fully in frame with margin; text not in the caption band; push-ins within 1.2-1.5x;
 - no clipped characters, no overlapping badges at window edges (the "Tax ID left blank" badge touching the edge was a real finding), no stacked caption lines;

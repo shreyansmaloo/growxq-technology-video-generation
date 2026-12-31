@@ -1,50 +1,52 @@
 {
-  "title": "GrowXQ - Claude Quick Write",
-  "theme": "dark",
-  "pre": [
-    0.2,
-    0.4,
-    0.4,
-    0.4,
-    0.4,
-    0.4,
-    0.4,
-    0.4,
-    0.4,
-    0.4
+ "title": "GrowXQ - Claude Quick Write",
+ "theme": "light",
+ "pre": [
+  0.3,
+  0.6,
+  0.3,
+  0.6,
+  0.3,
+  0.3,
+  0.3,
+  0.6,
+  0.3,
+  0.3
+ ],
+ "tail": [
+  0.6,
+  1.3,
+  1.1,
+  1.3,
+  0.5,
+  1.8,
+  1,
+  1.4,
+  0.6,
+  3.6
+ ],
+ "chapters": {
+  "names": [
+   "Talk or type",
+   "What it is",
+   "See it work",
+   "Turn it on",
+   "The reply",
+   "Shortcuts",
+   "Before you send"
   ],
-  "tail": [
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    0.8,
-    3.6
-  ],
-  "chapters": {
-    "names": [
-      "Why",
-      "What",
-      "Set up",
-      "Try it",
-      "Limits"
-    ],
-    "map": [
-      0,
-      1,
-      2,
-      2,
-      3,
-      3,
-      3,
-      3,
-      4,
-      4
-    ]
-  },
-  "folder": "Claude Quick Write"
+  "map": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   4,
+   5,
+   6,
+   6,
+   6
+  ]
+ },
+ "folder": "Claude Quick Write"
 }

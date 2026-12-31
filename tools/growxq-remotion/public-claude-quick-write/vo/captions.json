@@ -1,0 +1,427 @@
+{
+ "s1": [
+  [
+   0,
+   1.573,
+   "We talk faster than we type,"
+  ],
+  [
+   1.673,
+   3.823,
+   "so why not talk while the AI"
+  ],
+  [
+   3.823,
+   6.134,
+   "does the typing for us?"
+  ],
+  [
+   6.634,
+   8.599,
+   "Right now, a client's waiting"
+  ],
+  [
+   8.599,
+   11.176,
+   "for your reply about her GST notice."
+  ],
+  [
+   11.576,
+   13.165,
+   "You already know what to tell her."
+  ],
+  [
+   13.565,
+   16.23,
+   "So let's say it, check it, and send."
+  ]
+ ],
+ "s2": [
+  [
+   0,
+   2.39,
+   "Claude is an AI assistant,"
+  ],
+  [
+   2.39,
+   3.66,
+   "and its computer app"
+  ],
+  [
+   3.66,
+   6.023,
+   "now has a feature called quick write."
+  ],
+  [
+   6.423,
+   9.6,
+   "Hold down a key, talk, and your words"
+  ],
+  [
+   9.6,
+   12.27,
+   "are typed where your cursor is,"
+  ],
+  [
+   12.27,
+   13.723,
+   "in almost any app."
+  ],
+  [
+   14.124,
+   16.788,
+   "It can also rewrite your text when you ask."
+  ]
+ ],
+ "s3": [
+  [
+   0,
+   2.53,
+   "Let's reply to our client,"
+  ],
+  [
+   2.53,
+   3.956,
+   "Meera, from Shah Textiles."
+  ],
+  [
+   4.356,
+   6.976,
+   "We'll say this, and change our mind halfway."
+  ],
+  [
+   7.376,
+   10.14,
+   "I'll send you a draft in fifteen days,"
+  ],
+  [
+   10.14,
+   11.784,
+   "actually, make it ten days."
+  ],
+  [
+   12.183,
+   14.36,
+   "Ordinary voice typing usually"
+  ],
+  [
+   14.36,
+   16.684,
+   "writes down every word of that."
+  ],
+  [
+   17.084,
+   20.05,
+   "Now let's say exactly the same thing"
+  ],
+  [
+   20.05,
+   20.858,
+   "with quick write."
+  ],
+  [
+   21.258,
+   22.93,
+   "Claude can tidy that up,"
+  ],
+  [
+   22.93,
+   25.536,
+   "so only ten days goes into the reply."
+  ]
+ ],
+ "s4": [
+  [
+   0,
+   1.484,
+   "Here's how to turn it on."
+  ],
+  [
+   1.884,
+   4.411,
+   "In the Claude app, click your name,"
+  ],
+  [
+   4.411,
+   5.422,
+   "then Settings."
+  ],
+  [
+   5.822,
+   8.176,
+   "Search for quick write, open it,"
+  ],
+  [
+   8.176,
+   10.457,
+   "and switch on Dictate anywhere."
+  ],
+  [
+   10.957,
+   13.771,
+   "Read the notice, then click Got it."
+  ],
+  [
+   14.371,
+   16.535,
+   "A Mac also asks for Microphone"
+  ],
+  [
+   16.535,
+   18.339,
+   "and Accessibility access,"
+  ],
+  [
+   18.339,
+   20.431,
+   "to hear you and type for you."
+  ],
+  [
+   20.831,
+   23.041,
+   "Then click where you want to type,"
+  ],
+  [
+   23.041,
+   25.772,
+   "hold the Right Command key, and just talk."
+  ]
+ ],
+ "s5": [
+  [
+   0,
+   2.77,
+   "Next, we ask Meera for the invoice,"
+  ],
+  [
+   2.77,
+   4.827,
+   "but the line sounds blunt."
+  ],
+  [
+   5.227,
+   6.64,
+   "Highlight it, and hold"
+  ],
+  [
+   6.64,
+   8.631,
+   "Right Command and Right Option."
+  ],
+  [
+   9.03,
+   10.54,
+   "Now ask Claude to make it"
+  ],
+  [
+   10.54,
+   11.809,
+   "a little more polite."
+  ],
+  [
+   12.409,
+   14.509,
+   "You'll see the new version first,"
+  ],
+  [
+   14.509,
+   16.737,
+   "and if you're happy, click Replace."
+  ],
+  [
+   17.437,
+   20.381,
+   "If the text you highlight has bold or links,"
+  ],
+  [
+   20.381,
+   22.389,
+   "you'll need to add them again."
+  ]
+ ],
+ "s6": [
+  [
+   0,
+   1.182,
+   "Can't talk out loud?"
+  ],
+  [
+   1.532,
+   3.733,
+   "Hold Right Option on its own,"
+  ],
+  [
+   3.733,
+   6.01,
+   "and type your request instead."
+  ],
+  [
+   6.41,
+   8.212,
+   "Add a friendly closing line."
+  ],
+  [
+   9.112,
+   11.599,
+   "Claude may ask to read the window first,"
+  ],
+  [
+   11.599,
+   13.402,
+   "so it can match what's there."
+  ],
+  [
+   14.102,
+   15.894,
+   "Then it writes the closing,"
+  ],
+  [
+   15.894,
+   17.62,
+   "without you saying a word."
+  ]
+ ],
+ "s7": [
+  [
+   0,
+   2.39,
+   "Here are all three jobs on one card,"
+  ],
+  [
+   2.39,
+   3.714,
+   "for Mac and Windows."
+  ],
+  [
+   4.114,
+   5.218,
+   "Hold the keys down."
+  ],
+  [
+   5.569,
+   7.333,
+   "You can change them in Settings."
+  ]
+ ],
+ "s8": [
+  [
+   0,
+   3.35,
+   "Before you send it, read every name,"
+  ],
+  [
+   3.35,
+   4.72,
+   "amount and date,"
+  ],
+  [
+   4.72,
+   6.821,
+   "because Claude can get things wrong."
+  ],
+  [
+   7.221,
+   9.83,
+   "In this reply, that's Meera,"
+  ],
+  [
+   9.83,
+   14.315,
+   "the ₹48,600, and the ten days."
+  ]
+ ],
+ "s9": [
+  [
+   0,
+   1.72,
+   "Quick write listens only"
+  ],
+  [
+   1.72,
+   3.21,
+   "while you hold the key,"
+  ],
+  [
+   3.21,
+   5.044,
+   "but it can pick up people nearby."
+  ],
+  [
+   5.444,
+   8.38,
+   "Your words, and any text you select,"
+  ],
+  [
+   8.38,
+   10.08,
+   "go to Claude,"
+  ],
+  [
+   10.08,
+   11.72,
+   "but the sound isn't stored."
+  ],
+  [
+   12.121,
+   14.41,
+   "Claude also saves your requests"
+  ],
+  [
+   14.41,
+   16.364,
+   "and tidied text in a list."
+  ],
+  [
+   16.764,
+   18.03,
+   "You can delete it,"
+  ],
+  [
+   18.03,
+   20.738,
+   "but Claude keeps a record for a while."
+  ],
+  [
+   21.188,
+   22.97,
+   "So follow your firm's rules"
+  ],
+  [
+   22.97,
+   24.43,
+   "on client information."
+  ]
+ ],
+ "s10": [
+  [
+   0,
+   1.55,
+   "Now you can press send."
+  ],
+  [
+   2,
+   4.96,
+   "You had the answer all along,"
+  ],
+  [
+   4.96,
+   6.786,
+   "and now Meera has it too."
+  ],
+  [
+   7.236,
+   9.48,
+   "Next, try it on a file note"
+  ],
+  [
+   9.48,
+   10.866,
+   "or a payment reminder."
+  ],
+  [
+   11.466,
+   13.987,
+   "Follow GrowXQ for the next lesson."
+  ]
+ ]
+}

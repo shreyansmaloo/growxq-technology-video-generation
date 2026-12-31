@@ -1,0 +1,53 @@
+{
+  "title": "GrowXQ - Make Your Website Live with Your Own Domain",
+  "theme": "light",
+  "pre": [
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3,
+    0.3
+  ],
+  "tail": [
+    0.6,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.5,
+    0.6,
+    3.6
+  ],
+  "chapters": {
+    "names": [
+      "Make it yours",
+      "Name and home",
+      "Buy both",
+      "Move it in",
+      "Go live"
+    ],
+    "map": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4
+    ]
+  },
+  "folder": "Make Your Website Live with Your Own Domain"
+}

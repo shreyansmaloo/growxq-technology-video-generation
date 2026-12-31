@@ -30,10 +30,14 @@ ok('music continues under the end card', mean > -45, `last 5 s mean ${mean} dB`)
 let worst = 0;
 vo.forEach((v) => v.starts.forEach((st, i) => { if (i < v.starts.length - 1) worst = Math.max(worst, v.starts[i + 1] - (st + v.lens[i])); }));
 ok('no voice gap over 1.8 s (lag)', worst <= 1.8, `worst ${worst.toFixed(1)} s`);
-// the voice itself: stretched, dragging or uneven sentences are blocking (owner, 2026-12-30)
+// the voice itself: any sentence off the film's one pace, or dragging, is blocking (owner, 2026-12-30)
 const pace = spawnSync('node', [`${import.meta.dirname}/voice-pace.mjs`, slug], { encoding: 'utf8' });
-ok('voice natural and even (no stretching, no slow sentences)', pace.status === 0, pace.status === 0 ? 'every sentence checked' : 'see below');
+ok('voice at one even pace (no slow sentences)', pace.status === 0, pace.status === 0 ? 'every sentence checked' : 'see below');
 if (pace.status !== 0) console.log((pace.stdout + pace.stderr).trim().replace(/^/gm, '      '));
+// the first words the viewer hears, on their own (owner, 2026-12-30)
+const open = spawnSync('node', [`${import.meta.dirname}/opening-voice.mjs`, slug, video], { encoding: 'utf8' });
+ok('opening voice: even level, pause at the first comma', open.status === 0, open.status === 0 ? 'first 6 s checked' : 'see below');
+if (open.status !== 0) console.log((open.stdout + open.stderr).trim().replace(/^/gm, '      '));
 if (srtPath) {
   const srt = fs.readFileSync(srtPath, 'utf8');
   const cues = srt.split(/\r?\n\r?\n/).filter(Boolean).map((b) => b.split(/\r?\n/).slice(2).join(' '));

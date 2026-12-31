@@ -2,6 +2,7 @@
   "provider": "smallest",
   "voice": "reva",
   "speed": 0.88,
+  "pace": 0.9,
   "scenes": [
     {
       "gap": [
@@ -20,15 +21,6 @@
         "Building one used to be hard.",
         "AI made it easy.",
         "So let's build yours, and make it live."
-      ],
-      "speeds": [
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        1
       ]
     },
     {
@@ -55,13 +47,6 @@
         "It keeps what a firm's site needs in one place.",
         "A phone preview, a contact form that saves enquiries, a security check, and one Publish button.",
         "If you're not technical, that's less to figure out."
-      ],
-      "speeds": [
-        0.88,
-        0.88,
-        1,
-        0.88,
-        0.88
       ]
     },
     {
@@ -75,12 +60,6 @@
         "Lovable needs to know all about your company.",
         "What you do, who you help, and how you work.",
         "Writing all that takes time, and most firms are too busy for it."
-      ],
-      "speeds": [
-        1,
-        0.88,
-        0.88,
-        0.88
       ]
     },
     {
@@ -107,12 +86,6 @@
         "You'll find it in the description, and on the templates page at GrowXQ.com.",
         "It tells ChatGPT to use what it already knows, and ask you about the rest.",
         "And it says: don't invent testimonials, numbers or awards."
-      ],
-      "speeds": [
-        1,
-        1,
-        0.88,
-        1
       ]
     },
     {
@@ -128,13 +101,6 @@
         "Leave out client names and figures.",
         "It turns all that into a brief for Lovable.",
         "Read it before you copy it."
-      ],
-      "speeds": [
-        1,
-        0.88,
-        0.88,
-        0.88,
-        0.88
       ]
     },
     {
@@ -156,16 +122,6 @@
         "Attach a screenshot of it, and ask for that style.",
         "Tell Lovable not to copy its words, logo or pictures.",
         "Then send."
-      ],
-      "speeds": [
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        1
       ]
     },
     {
@@ -196,14 +152,6 @@
         "If it asks you a question, just answer it.",
         "There it is.",
         "Then switch to the phone view, because clients will open it on their phones."
-      ],
-      "speeds": [
-        1,
-        0.88,
-        0.88,
-        0.88,
-        0.88,
-        0.88
       ]
     },
     {

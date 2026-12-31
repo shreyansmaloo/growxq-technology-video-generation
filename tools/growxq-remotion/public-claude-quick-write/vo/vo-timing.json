@@ -1,187 +1,287 @@
 {
  "s1": {
-  "total": 22.281,
+  "total": 16.23,
   "starts": [
    0,
-   3.057,
-   8.245,
-   15.889
+   1.673,
+   6.634,
+   11.576,
+   13.565
   ],
   "lens": [
-   2.557,
-   4.688,
-   7.244,
-   6.392
+   1.573,
+   4.461,
+   4.542,
+   1.589,
+   2.665
+  ],
+  "raw": [
+   1.415,
+   4.015,
+   4.088,
+   1.43,
+   2.399
   ],
   "text": [
-   "Typing is slower than we think.",
-   "Your thoughts run ahead, while your fingers try to catch up.",
-   "We learned AI tools and automation to save time, but never noticed how much time typing takes.",
-   "Talking keeps up with your thinking, and that's where Claude's new quick write comes in."
+   "We talk faster than we type.",
+   "So why not talk while the AI does the typing for us?",
+   "Right now, a client's waiting for your reply about her GST notice.",
+   "You already know what to tell her.",
+   "So let's say it, check it, and send."
   ]
  },
  "s2": {
-  "total": 13.184,
+  "total": 16.787,
   "starts": [
    0,
-   4.235
+   6.423,
+   14.124
   ],
   "lens": [
-   3.835,
-   8.949
+   6.023,
+   7.3,
+   2.664
+  ],
+  "raw": [
+   5.421,
+   6.57,
+   2.397
   ],
   "text": [
-   "Quick write is part of the Claude desktop app.",
-   "Hold one key, talk, and clean text lands where your cursor is, in most apps, like your email or a document."
+   "Claude is an AI assistant, and its computer app now has a feature called quick write.",
+   "Hold down a key, talk, and your words are typed where your cursor is, in almost any app.",
+   "It can also rewrite your text when you ask."
   ]
  },
  "s3": {
-  "total": 10.627,
+  "total": 25.536,
   "starts": [
    0,
-   6.366
+   4.356,
+   7.376,
+   12.183,
+   17.084,
+   21.258
   ],
   "lens": [
-   5.966,
-   4.261
+   3.956,
+   2.62,
+   4.408,
+   4.501,
+   3.774,
+   4.278
+  ],
+  "raw": [
+   3.56,
+   2.358,
+   3.967,
+   4.051,
+   3.397,
+   3.85
   ],
   "text": [
-   "Turn it on in Settings, Desktop app, Quick write, and switch on Dictate anywhere.",
-   "A Mac will also ask for Accessibility and Microphone access."
+   "Let's reply to our client, Meera, from Shah Textiles.",
+   "We'll say this, and change our mind halfway.",
+   "I'll send you a draft in fifteen days, actually, make it ten days.",
+   "Ordinary voice typing usually writes down every word of that.",
+   "Now let's say exactly the same thing with quick write.",
+   "Claude can tidy that up, so only ten days goes into the reply."
   ]
  },
  "s4": {
-  "total": 15.262,
+  "total": 25.772,
   "starts": [
    0,
-   3.809,
-   8.47,
-   12.705
+   1.884,
+   5.822,
+   10.957,
+   14.371,
+   20.831
   ],
   "lens": [
-   3.409,
-   4.261,
-   3.835,
-   2.557
+   1.484,
+   3.538,
+   4.635,
+   2.814,
+   6.06,
+   4.941
+  ],
+  "raw": [
+   1.335,
+   3.184,
+   4.172,
+   2.532,
+   5.454,
+   4.447
   ],
   "text": [
-   "On a Mac, hold Right Command to talk.",
-   "Add Right Option to ask Claude to write for you.",
-   "Right Option alone lets you type your request instead.",
-   "The Windows keys are on screen."
+   "Here's how to turn it on.",
+   "In the Claude app, click your name, then Settings.",
+   "Search for quick write, open it, and switch on Dictate anywhere.",
+   "Read the notice, then click Got it.",
+   "A Mac also asks for Microphone and Accessibility access, to hear you and type for you.",
+   "Then click where you want to type, hold the Right Command key, and just talk."
   ]
  },
  "s5": {
-  "total": 34.586,
+  "total": 22.39,
   "starts": [
    0,
-   6.366,
-   12.506,
-   20.15,
-   21.402,
-   28.194
+   5.227,
+   9.03,
+   12.409,
+   17.437
   ],
   "lens": [
-   5.966,
-   5.54,
-   7.244,
-   0.852,
-   6.392,
-   6.392
+   4.827,
+   3.404,
+   2.779,
+   4.328,
+   4.952
+  ],
+  "raw": [
+   4.344,
+   3.063,
+   2.501,
+   3.895,
+   4.457
   ],
   "text": [
-   "Picture a client, Meera from Shah Textiles, who has emailed about her GST notice.",
-   "Click into your reply, hold Right Command, and talk the way you think.",
-   "Get a word wrong, add an um, then say fifteen days and change your mind to ten.",
-   "Let go.",
-   "The grammar is fixed, the um is gone, and only the ten days are kept.",
-   "It tidies the sentence, so it reads as if you had typed it with care."
+   "Next, we ask Meera for the invoice, but the line sounds blunt.",
+   "Highlight it, and hold Right Command and Right Option.",
+   "Now ask Claude to make it a little more polite.",
+   "You'll see the new version first, and if you're happy, click Replace.",
+   "If the text you highlight has bold or links, you'll need to add them again."
   ]
  },
  "s6": {
-  "total": 11.88,
+  "total": 17.62,
   "starts": [
    0,
-   2.957,
-   9.749
+   1.532,
+   6.41,
+   9.112,
+   14.102
   ],
   "lens": [
-   2.557,
-   6.392,
-   2.131
+   1.182,
+   4.478,
+   1.802,
+   4.29,
+   3.518
   ],
-  "text": [
-   "The last line still sounds blunt.",
-   "Select it, hold Right Command and Right Option, and say, make it polite and short.",
-   "It is rewritten in place."
-  ]
- },
- "s7": {
-  "total": 13.584,
-  "starts": [
-   0,
-   2.105,
-   9.749
-  ],
-  "lens": [
-   1.705,
-   7.244,
-   3.835
+  "raw": [
+   1.064,
+   4.03,
+   1.622,
+   3.861,
+   3.166
   ],
   "text": [
    "Can't talk out loud?",
-   "Select a clause in her engagement letter, hold Right Option, and type the words shorter, same meaning.",
-   "Then check it, because wording help isn't legal review."
+   "Hold Right Option on its own, and type your request instead.",
+   "Add a friendly closing line.",
+   "Claude may ask to read the window first, so it can match what's there.",
+   "Then it writes the closing, without you saying a word."
+  ]
+ },
+ "s7": {
+  "total": 7.332,
+  "starts": [
+   0,
+   4.114,
+   5.569
+  ],
+  "lens": [
+   3.714,
+   1.104,
+   1.764
+  ],
+  "raw": [
+   3.343,
+   0.994,
+   1.588
+  ],
+  "text": [
+   "Here are all three jobs on one card, for Mac and Windows.",
+   "Hold the keys down.",
+   "You can change them in Settings."
   ]
  },
  "s8": {
-  "total": 5.114,
+  "total": 14.316,
   "starts": [
-   0
+   0,
+   7.221
   ],
   "lens": [
-   5.114
+   6.821,
+   7.094
+  ],
+  "raw": [
+   6.139,
+   6.385
   ],
   "text": [
-   "It works the same for file notes, invoice reminders and budget commentary."
+   "Before you send it, read every name, amount and date, because Claude can get things wrong.",
+   "In this reply, that's Meera, the forty-eight thousand six hundred rupees, and the ten days."
   ]
  },
  "s9": {
-  "total": 22.507,
+  "total": 24.43,
   "starts": [
    0,
-   3.809,
-   10.601,
-   19.098
+   5.444,
+   12.121,
+   16.764,
+   21.188
   ],
   "lens": [
-   3.409,
-   6.392,
-   8.097,
-   3.409
+   5.044,
+   6.276,
+   4.243,
+   3.974,
+   3.242
+  ],
+  "raw": [
+   4.54,
+   5.649,
+   3.819,
+   3.576,
+   2.918
   ],
   "text": [
-   "Before you send, read every name and amount.",
-   "What you say, and any text you select, is sent to Claude to be processed.",
-   "Your audio isn't stored, and your requests sit in a quick write list you can delete in Settings, Privacy.",
-   "So keep client details within your firm's policy."
+   "Quick write listens only while you hold the key, but it can pick up people nearby.",
+   "Your words, and any text you select, go to Claude, but the sound isn't stored.",
+   "Claude also saves your requests and tidied text in a list.",
+   "You can delete it, but Claude keeps a record for a while.",
+   "So follow your firm's rules on client information."
   ]
  },
  "s10": {
-  "total": 12.932,
+  "total": 13.987,
   "starts": [
    0,
-   3.383,
-   10.375
+   2,
+   7.236,
+   11.466
   ],
   "lens": [
-   2.983,
-   6.392,
-   2.557
+   1.55,
+   4.786,
+   3.63,
+   2.521
+  ],
+  "raw": [
+   1.395,
+   4.308,
+   3.267,
+   2.269
   ],
   "text": [
-   "That key was always on your keyboard.",
-   "Now it types your client replies as you talk, and you do the final read.",
+   "Now you can press send.",
+   "You had the answer all along, and now Meera has it too.",
+   "Next, try it on a file note or a payment reminder.",
    "Follow GrowXQ for the next lesson."
   ]
  }

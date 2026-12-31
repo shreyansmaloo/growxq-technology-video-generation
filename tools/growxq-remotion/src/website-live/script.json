@@ -1,0 +1,166 @@
+{
+  "provider": "smallest",
+  "voice": "reva",
+  "speed": 0.88,
+  "pace": 0.9,
+  "scenes": [
+    {
+      "gap": [
+        0.4,
+        0.55,
+        0.5
+      ],
+      "sentences": [
+        "In the last video, we created a website.",
+        "But look at its address. It has another company's name on it.",
+        "So, how do we make it ours?",
+        "If you haven't watched how to create your website, please watch part one first."
+      ]
+    },
+    {
+      "gap": [
+        0.35,
+        0.35,
+        0.45,
+        0.4
+      ],
+      "sentences": [
+        "We give it a name of its own, called a domain.",
+        "Computers find each other by numbers, called IP addresses.",
+        "Numbers are hard to remember, so websites get names, like the contacts in your phone.",
+        "Dot com is the best known ending, but there are many others.",
+        "For Neemstone, our made-up tax practice, we'll use dot site."
+      ]
+    },
+    {
+      "gap": [
+        0.4,
+        0.4,
+        0.45,
+        0.5
+      ],
+      "sentences": [
+        "Your website also needs a home.",
+        "Its files sit on a computer that's always on, so any browser can fetch them, day or night.",
+        "That space is called hosting.",
+        "So the domain is your address, and hosting is the building.",
+        "Until now, Lovable has been hosting ours. Today we move it to Hostinger."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45,
+        0.45,
+        0.5,
+        0.45
+      ],
+      "sentences": [
+        "On Hostinger, pick your hosting plan first. We used Premium, and our pages worked on it.",
+        "A plan of a year or longer can include your domain free for the first year.",
+        "Check the renewal price, because it can be much higher than the first year.",
+        "And look for the coupon code in the description, for an extra discount.",
+        "Once you've paid, claim your free domain, and type the name you want.",
+        "Neemstone dot site is available. If yours is gone, try another ending."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45
+      ],
+      "sentences": [
+        "When you register the name, use your firm's details, and an email the firm controls.",
+        "Click the link in the verification email within fifteen days, or your domain can be suspended.",
+        "And keep automatic renewal on, because the name stays yours only while you renew it."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45,
+        0.45,
+        0.45,
+        0.4
+      ],
+      "sentences": [
+        "Now let's move the website. Its files are still inside Lovable.",
+        "Open your website there, click More, then Developer, then Git.",
+        "Choose GitHub, a free place to keep website files. Sign up if you're new, and connect it.",
+        "Lovable puts a private copy there.",
+        "On GitHub, click the button marked Code, then Download ZIP.",
+        "You get your website's files, packed into one."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ],
+      "sentences": [
+        "Back in Hostinger, open Websites, and click Add website.",
+        "Choose the option, I have a site, then Upload your website files.",
+        "Take the temporary address for now, and add your ZIP.",
+        "Hostinger works out most settings by itself. Ours also asked for database details.",
+        "For simple pages, we removed those rows. If your site stores information, get help here first.",
+        "Click Deploy, which means put it online. Ours took about a minute."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.35,
+        0.5
+      ],
+      "sentences": [
+        "Open the temporary address, and check every page.",
+        "One warning. Our contact form stopped sending messages after the move.",
+        "If you rely on yours, don't switch over yet. We'll cover forms in a separate video.",
+        "And changes you make in Lovable won't appear here by themselves. Download the ZIP again, click Redeploy, and upload it."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.45,
+        0.45,
+        0.45
+      ],
+      "sentences": [
+        "Last step. Put your name on the door.",
+        "On your site's page in Hostinger, find Domain, and click Connect.",
+        "Type your name, choose it from the list, and click Next.",
+        "If Hostinger asks you to prove the name is yours, follow the steps it shows.",
+        "Ours opened within minutes of connecting, but it can take a day or two."
+      ]
+    },
+    {
+      "gap": [
+        0.6,
+        0.5
+      ],
+      "sentences": [
+        "Now type the new address.",
+        "There's Neemstone, on its own name.",
+        "It opens on a phone too."
+      ]
+    },
+    {
+      "gap": [
+        0.45,
+        0.5,
+        0.45
+      ],
+      "sentences": [
+        "A domain won't bring you clients by itself.",
+        "But your own name looks right on your visiting card.",
+        "So search for your firm's name, and see if it's still available.",
+        "Follow GrowXQ for the next lesson."
+      ]
+    }
+  ],
+  "model": "lightning_v3.1_pro"
+}

@@ -1,0 +1,327 @@
+{
+ "s1": {
+  "total": 16.816,
+  "starts": [
+   0,
+   4.224,
+   8.856,
+   11.645
+  ],
+  "lens": [
+   3.824,
+   4.082,
+   2.288,
+   5.172
+  ],
+  "raw": [
+   3.442,
+   3.674,
+   2.059,
+   4.655
+  ],
+  "text": [
+   "In the last video, we created a website.",
+   "But look at its address. It has another company's name on it.",
+   "So, how do we make it ours?",
+   "If you haven't watched how to create your website, please watch part one first."
+  ]
+ },
+ "s2": {
+  "total": 24.535,
+  "starts": [
+   0,
+   3.672,
+   8.192,
+   14.494,
+   19.56
+  ],
+  "lens": [
+   3.322,
+   4.17,
+   5.852,
+   4.665,
+   4.975
+  ],
+  "raw": [
+   2.99,
+   3.753,
+   5.267,
+   4.199,
+   4.478
+  ],
+  "text": [
+   "We give it a name of its own, called a domain.",
+   "Computers find each other by numbers, called IP addresses.",
+   "Numbers are hard to remember, so websites get names, like the contacts in your phone.",
+   "Dot com is the best known ending, but there are many others.",
+   "For Neemstone, our made-up tax practice, we'll use dot site."
+  ]
+ },
+ "s3": {
+  "total": 21.677,
+  "starts": [
+   0,
+   2.528,
+   9.707,
+   12.421,
+   16.868
+  ],
+  "lens": [
+   2.128,
+   6.78,
+   2.264,
+   3.947,
+   4.808
+  ],
+  "raw": [
+   1.915,
+   6.102,
+   2.037,
+   3.553,
+   4.327
+  ],
+  "text": [
+   "Your website also needs a home.",
+   "Its files sit on a computer that's always on, so any browser can fetch them, day or night.",
+   "That space is called hosting.",
+   "So the domain is your address, and hosting is the building.",
+   "Until now, Lovable has been hosting ours. Today we move it to Hostinger."
+  ]
+ },
+ "s4": {
+  "total": 33.112,
+  "starts": [
+   0,
+   6.37,
+   12.113,
+   17.391,
+   22.562,
+   27.583
+  ],
+  "lens": [
+   5.92,
+   5.293,
+   4.828,
+   4.671,
+   4.57,
+   5.53
+  ],
+  "raw": [
+   5.328,
+   4.764,
+   4.345,
+   4.204,
+   4.113,
+   4.977
+  ],
+  "text": [
+   "On Hostinger, pick your hosting plan first. We used Premium, and our pages worked on it.",
+   "A plan of a year or longer can include your domain free for the first year.",
+   "Check the renewal price, because it can be much higher than the first year.",
+   "And look for the coupon code in the description, for an extra discount.",
+   "Once you've paid, claim your free domain, and type the name you want.",
+   "Neemstone dot site is available. If yours is gone, try another ending."
+  ]
+ },
+ "s5": {
+  "total": 19.047,
+  "starts": [
+   0,
+   6.724,
+   13.413
+  ],
+  "lens": [
+   6.274,
+   6.239,
+   5.634
+  ],
+  "raw": [
+   5.647,
+   5.615,
+   5.071
+  ],
+  "text": [
+   "When you register the name, use your firm's details, and an email the firm controls.",
+   "Click the link in the verification email within fifteen days, or your domain can be suspended.",
+   "And keep automatic renewal on, because the name stays yours only while you renew it."
+  ]
+ },
+ "s6": {
+  "total": 27.046,
+  "starts": [
+   0,
+   4.895,
+   9.815,
+   16.428,
+   19.009,
+   24.21
+  ],
+  "lens": [
+   4.445,
+   4.47,
+   6.163,
+   2.131,
+   4.802,
+   2.835
+  ],
+  "raw": [
+   4,
+   4.023,
+   5.547,
+   1.918,
+   4.321,
+   2.552
+  ],
+  "text": [
+   "Now let's move the website. Its files are still inside Lovable.",
+   "Open your website there, click More, then Developer, then Git.",
+   "Choose GitHub, a free place to keep website files. Sign up if you're new, and connect it.",
+   "Lovable puts a private copy there.",
+   "On GitHub, click the button marked Code, then Download ZIP.",
+   "You get your website's files, packed into one."
+  ]
+ },
+ "s7": {
+  "total": 31.597,
+  "starts": [
+   0,
+   4.886,
+   9.898,
+   13.382,
+   19.523,
+   27.074
+  ],
+  "lens": [
+   4.436,
+   4.563,
+   3.033,
+   5.691,
+   7.101,
+   4.523
+  ],
+  "raw": [
+   3.992,
+   4.107,
+   2.73,
+   5.122,
+   6.39,
+   4.071
+  ],
+  "text": [
+   "Back in Hostinger, open Websites, and click Add website.",
+   "Choose the option, I have a site, then Upload your website files.",
+   "Take the temporary address for now, and add your ZIP.",
+   "Hostinger works out most settings by itself. Ours also asked for database details.",
+   "For simple pages, we removed those rows. If your site stores information, get help here first.",
+   "Click Deploy, which means put it online. Ours took about a minute."
+  ]
+ },
+ "s8": {
+  "total": 24.186,
+  "starts": [
+   0,
+   4.339,
+   10.015,
+   15.988
+  ],
+  "lens": [
+   3.889,
+   5.326,
+   5.472,
+   8.198
+  ],
+  "raw": [
+   3.5,
+   4.794,
+   4.925,
+   7.379
+  ],
+  "text": [
+   "Open the temporary address, and check every page.",
+   "One warning. Our contact form stopped sending messages after the move.",
+   "If you rely on yours, don't switch over yet. We'll cover forms in a separate video.",
+   "And changes you make in Lovable won't appear here by themselves. Download the ZIP again, click Redeploy, and upload it."
+  ]
+ },
+ "s9": {
+  "total": 23.334,
+  "starts": [
+   0,
+   2.649,
+   7.527,
+   11.958,
+   18.443
+  ],
+  "lens": [
+   2.199,
+   4.428,
+   3.981,
+   6.035,
+   4.891
+  ],
+  "raw": [
+   1.979,
+   3.985,
+   3.583,
+   5.432,
+   4.402
+  ],
+  "text": [
+   "Last step. Put your name on the door.",
+   "On your site's page in Hostinger, find Domain, and click Connect.",
+   "Type your name, choose it from the list, and click Next.",
+   "If Hostinger asks you to prove the name is yours, follow the steps it shows.",
+   "Ours opened within minutes of connecting, but it can take a day or two."
+  ]
+ },
+ "s10": {
+  "total": 7.334,
+  "starts": [
+   0,
+   2.791,
+   5.938
+  ],
+  "lens": [
+   2.191,
+   2.647,
+   1.396
+  ],
+  "raw": [
+   1.972,
+   2.382,
+   1.256
+  ],
+  "text": [
+   "Now type the new address.",
+   "There's Neemstone, on its own name.",
+   "It opens on a phone too."
+  ]
+ },
+ "s11": {
+  "total": 14.929,
+  "starts": [
+   0,
+   3.704,
+   7.217,
+   12.213
+  ],
+  "lens": [
+   3.254,
+   3.012,
+   4.546,
+   2.716
+  ],
+  "raw": [
+   2.929,
+   2.711,
+   4.091,
+   2.444
+  ],
+  "text": [
+   "A domain won't bring you clients by itself.",
+   "But your own name looks right on your visiting card.",
+   "So search for your firm's name, and see if it's still available.",
+   "Follow GrowXQ for the next lesson."
+  ]
+ }
+}

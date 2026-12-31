@@ -33,10 +33,10 @@ const timing = fs.existsSync(tpath) ? JSON.parse(fs.readFileSync(tpath, 'utf8'))
 for (const [si, sc] of cfg.scenes.entries()) {
   const n = si + 1;
   if (only.length && !only.includes(n)) continue;
-  const starts = [], lens = [], files = [];
+  const starts = [], lens = [], files = [], raws = [];
   let t = 0;
   for (const [k, text] of sc.sentences.entries()) {
-    const speed = sc.speeds?.[k] ?? sc.speed ?? cfg.speed ?? 1; // a slow sentence is spoken again faster ("speeds": one per sentence), never stretched
+    const speed = cfg.speed ?? 1; // one speed and one pace for the whole film, never per scene or sentence (owner, 2026-12-30)
     const key = crypto.createHash('md5').update([dry ? 'dry' : cfg.provider, cfg.voice, speed, text].join('|')).digest('hex').slice(0, 10);
     const cut = `${parts}/${key}.wav`;
     if (!fs.existsSync(cut)) {
@@ -50,7 +50,11 @@ for (const [si, sc] of cfg.scenes.entries()) {
         fs.unlinkSync(raw);
       }
     }
-    files.push(cut);
+    raws.push(Number(dur(cut).toFixed(3)));
+    // the house pace: every sentence is played at the same cfg.pace (0.9), which keeps Reva's held word endings (padded first: atempo drops the last 0.03 s)
+    const paced = cfg.pace && cfg.pace !== 1 ? `${parts}/${key}-p${cfg.pace}.wav` : cut;
+    if (!fs.existsSync(paced)) execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', cut, '-af', `apad=pad_dur=0.3,atempo=${cfg.pace},atrim=0:${(dur(cut) / cfg.pace).toFixed(4)}`, paced]);
+    files.push(paced);
   }
   const inputs = [], labels = [];
   files.forEach((f, k) => {
@@ -59,10 +63,10 @@ for (const [si, sc] of cfg.scenes.entries()) {
     if (k < files.length - 1) { const g = sc.gap[k] ?? 0.5; t += g; inputs.push('-f', 'lavfi', '-t', String(g), '-i', 'anullsrc=r=44100:cl=mono'); labels.push(`[${labels.length}:a]`); }
   });
   execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', `${labels.join('')}concat=n=${labels.length}:v=0:a=1[a]`, '-map', '[a]', '-ar', '44100', `${dir}/s${n}.wav`]);
-  timing[`s${n}`] = { total: Number(dur(`${dir}/s${n}.wav`).toFixed(3)), starts, lens, raw: [...lens], text: sc.sentences }; // raw = length as spoken; qa/verify.mjs fails a voice that was stretched
+  timing[`s${n}`] = { total: Number(dur(`${dir}/s${n}.wav`).toFixed(3)), starts, lens, raw: raws, text: sc.sentences }; // raw = length as recorded; qa/voice-pace.mjs checks that every sentence got the same pace
   const words = sc.sentences.join(' ').split(/\s+/).length;
   const speaking = lens.reduce((a, b) => a + b, 0);
-  console.log(`s${n}`, `${timing[`s${n}`].total.toFixed(1)}s`, `${Math.round(words / speaking * 60)} wpm speaking (information only: never stretch the voice to reach a wpm)`, `${Math.round(words / timing[`s${n}`].total * 60)} wpm incl. pauses`, dry ? '(DRY: silent placeholder)' : '');
+  console.log(`s${n}`, `${timing[`s${n}`].total.toFixed(1)}s`, `${Math.round(words / speaking * 60)} wpm speaking (information only: never re-pace a scene to reach a wpm)`, `${Math.round(words / timing[`s${n}`].total * 60)} wpm incl. pauses`, dry ? '(DRY: silent placeholder)' : '');
 }
 fs.writeFileSync(tpath, JSON.stringify(timing, null, 1));
 

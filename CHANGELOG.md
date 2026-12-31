@@ -6,6 +6,14 @@ One line per change to how videos are made. Owner's words and reasons: `.claude/
 - Added a team Telegram relay and local Claude Code runner for shared video checkpoint answers. Setup: `docs/TELEGRAM.md`.
 - Tracker sheet updates directly through an Apps Script web app (`tools/tracker/tracker.gs`, `track.mjs`); the Sheets connector is the fallback.
 
+## 2026-12-30: captions never over 44 characters
+- `src/lib/captions.js` now splits the last piece of a long sentence too, on screen and in the SRT.
+
+## 2026-12-30: opening voice and real demos
+- New check `scripts/qa/opening-voice.mjs`: the first 6 seconds of voice are measured on their own; runs inside `verify.mjs` and blocks a film (rules.md section 9, audio QA agent).
+- How-to videos show the real app, set-up and a live demo; never all illustration (rules.md section 5).
+- Screen scenes show the full app window, large; private details covered and replaced with made-up data (rules.md section 5).
+
 ## 2026-12-29: calm channel look
 - Scenes match the published GrowXQ YouTube videos: light, small neat text, subtle motion (rules.md section 5, scene builder and visual QA agents).
 - One part is approved by the owner before the rest are built.
@@ -13,8 +21,7 @@ One line per change to how videos are made. Owner's words and reasons: `.claude/
 - Chapter pills are named to fit each video; stronger hook copywriting pattern (rules.md section 3).
 - Mix the scene changes: in place, slide with a soft swoosh, panel beside, reshape, move closer, each for its job (rules.md section 5; `change` list in `film.tsx`). Older films keep `change: 'push'`.
 - QA cannot pass a film without the voice check: it now runs inside `verify.mjs`, and the QA lead reports its result.
-- House voice speed is 0.9 for the whole film (was 0.88), set when recording; no part may be more than 15% off the film's pace.
-- The voice is never stretched: the 155-165 wpm step is gone, slow sentences are generated again, and `scripts/qa/voice-pace.mjs` checks every sentence (rules.md section 9).
+- The GrowXQ voice: recorded at 0.88 and played at one pace, 0.9, for the whole film, never per scene. It keeps Reva's held word endings; `voice-pace.mjs` checks every sentence (rules.md section 9).
 - Pictures follow a voice that is recorded again later (`design` in `film.tsx`, `lib/retime.ts`).
 - Git ignores videos, images and stills; they go to Google Drive.
 - Kit: `src/lib/soft.tsx` and the new-project template now starts in this look.

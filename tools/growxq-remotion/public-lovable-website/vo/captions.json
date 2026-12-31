@@ -1,582 +1,582 @@
 {
  "s1": [
   [
-   0,
-   2.67,
+   0.0,
+   2.96,
    "A new client just searched for your firm."
   ],
   [
-   3.15,
-   5.0,
+   3.44,
+   5.48,
    "You weren't found."
   ],
   [
-   5.0,
-   6.11,
+   5.48,
+   6.74,
    "Another firm was."
   ],
   [
-   6.75,
-   9.84,
+   7.38,
+   10.79,
    "Today, most new clients check you online"
   ],
   [
-   9.84,
-   10.87,
+   10.79,
+   11.95,
    "before they trust you."
   ],
   [
-   11.24,
-   13.34,
+   12.32,
+   14.66,
    "And your website is the main place"
   ],
   [
-   13.34,
-   14.42,
+   14.66,
+   15.86,
    "you earn that trust."
   ],
   [
-   15.01,
-   16.71,
+   16.45,
+   18.33,
    "Building one used to be hard."
   ],
   [
-   16.98,
-   18.06,
+   18.61,
+   19.8,
    "AI made it easy."
   ],
   [
-   18.59,
-   21.07,
+   20.34,
+   23.28,
    "So let's build yours, and make it live."
   ]
  ],
  "s2": [
   [
-   0,
-   3.24,
+   0.0,
+   3.6,
    "We'll use Lovable, at lovable.dev."
   ],
   [
-   3.54,
-   5.52,
+   3.9,
+   6.11,
    "You describe the website you want"
   ],
   [
-   5.52,
-   6.59,
+   6.11,
+   7.3,
    "in plain English,"
   ],
   [
-   6.59,
-   8.92,
+   7.3,
+   9.87,
    "and it makes a first version you can change."
   ],
   [
-   9.32,
-   11.46,
+   10.28,
+   12.66,
    "Our example is Neemstone,"
   ],
   [
-   11.46,
-   13.73,
+   12.66,
+   15.18,
    "a made-up tax and accounting practice."
   ]
  ],
  "s3": [
   [
-   0,
-   2.96,
+   0.0,
+   3.29,
    "ChatGPT and Claude can build web pages too."
   ],
   [
-   3.26,
-   4.34,
+   3.59,
+   4.79,
    "But Lovable is made"
   ],
   [
-   4.34,
-   6.61,
+   4.79,
+   7.31,
    "for building websites and apps."
   ],
   [
-   7.01,
-   9.25,
+   7.71,
+   10.49,
    "It keeps what a firm's site needs"
   ],
   [
-   9.25,
-   10.01,
+   10.49,
+   11.55,
    "in one place."
   ],
   [
-   10.41,
-   11.88,
+   11.95,
+   13.58,
    "A phone preview,"
   ],
   [
-   11.88,
-   14.99,
+   13.58,
+   17.03,
    "a contact form that saves enquiries,"
   ],
   [
-   14.99,
-   16.28,
+   17.03,
+   18.48,
    "a security check,"
   ],
   [
-   16.28,
-   17.63,
+   18.48,
+   19.96,
    "and one Publish button."
   ],
   [
-   18.13,
-   19.46,
+   20.47,
+   21.9,
    "If you're not technical,"
   ],
   [
-   19.46,
-   20.84,
+   21.9,
+   23.47,
    "that's less to figure out."
   ]
  ],
  "s4": [
   [
-   0,
-   1.05,
+   0.0,
+   1.77,
    "There's one hard part."
   ],
   [
-   1.38,
-   3.12,
+   2.1,
+   4.02,
    "Lovable needs to know"
   ],
   [
-   3.12,
-   4.3,
+   4.02,
+   5.35,
    "all about your company."
   ],
   [
-   4.63,
-   7.72,
+   5.68,
+   9.11,
    "What you do, who you help, and how you work."
   ],
   [
-   8.16,
-   10.12,
+   9.56,
+   11.74,
    "Writing all that takes time,"
   ],
   [
-   10.12,
-   12.2,
+   11.74,
+   14.04,
    "and most firms are too busy for it."
   ]
  ],
  "s5": [
   [
-   0,
-   2.0,
+   0.0,
+   2.21,
    "That's where ChatGPT comes in,"
   ],
   [
-   2.0,
-   2.98,
+   2.21,
+   3.31,
    "for two reasons."
   ],
   [
-   3.43,
-   5.57,
+   3.76,
+   6.12,
    "One, if you use it every day,"
   ],
   [
-   5.57,
-   7.4,
+   6.12,
+   8.13,
    "chances are it already knows"
   ],
   [
-   7.4,
-   8.69,
+   8.13,
+   9.61,
    "a lot about your firm."
   ],
   [
-   9.03,
-   10.0,
+   9.95,
+   10.93,
    "So it can draft"
   ],
   [
-   10.0,
-   11.46,
+   10.93,
+   12.65,
    "what your website should say."
   ],
   [
-   11.91,
-   13.88,
+   13.1,
+   15.39,
    "Two, planning there can save you"
   ],
   [
-   13.88,
    15.39,
+   16.97,
    "some Lovable credits,"
   ],
   [
-   15.39,
-   17.74,
+   16.97,
+   19.57,
    "the balance Lovable uses up as it works."
   ]
  ],
  "s6": [
   [
-   0,
-   1.87,
+   0.0,
+   2.21,
    "Paste our detailed prompt,"
   ],
   [
-   1.87,
-   3.44,
+   2.21,
+   4.37,
    "a set of written instructions,"
   ],
   [
-   3.44,
-   4.45,
+   4.37,
+   5.78,
    "into ChatGPT."
   ],
   [
-   4.82,
-   6.38,
+   6.15,
+   8.31,
    "You'll find it in the description,"
   ],
   [
-   6.38,
-   9.54,
+   8.31,
+   11.49,
    "and on the templates page at GrowXQ.com."
   ],
   [
-   10.01,
    11.95,
+   14.05,
    "It tells ChatGPT to use"
   ],
   [
-   11.95,
-   13.54,
+   14.05,
+   15.87,
    "what it already knows,"
   ],
   [
-   13.54,
-   14.88,
+   15.87,
+   17.36,
    "and ask you about the rest."
   ],
   [
-   15.25,
-   17.9,
+   17.74,
+   21.41,
    "And it says: don't invent testimonials,"
   ],
   [
-   17.9,
-   19.07,
+   21.41,
+   23.35,
    "numbers or awards."
   ]
  ],
  "s7": [
   [
-   0,
-   1.83,
+   0.0,
+   2.7,
    "First it lists what it knows,"
   ],
   [
-   1.83,
-   3.61,
+   2.7,
+   4.76,
    "so correct anything that's wrong."
   ],
   [
-   4.06,
-   5.52,
+   5.22,
+   6.96,
    "Then answer its questions"
   ],
   [
-   5.52,
-   6.68,
+   6.96,
+   8.13,
    "in plain sentences."
   ],
   [
-   7.02,
-   9.05,
+   8.47,
+   10.72,
    "Leave out client names and figures."
   ],
   [
-   9.62,
-   11.85,
+   11.29,
+   13.77,
    "It turns all that into a brief for Lovable."
   ],
   [
-   12.29,
-   13.66,
+   14.22,
+   15.73,
    "Read it before you copy it."
   ]
  ],
  "s8": [
   [
-   0,
-   1.6,
+   0.0,
+   1.76,
    "Now open Lovable,"
   ],
   [
-   1.6,
-   3.06,
+   1.76,
+   3.4,
    "and create your account."
   ],
   [
-   3.39,
-   4.68,
+   3.73,
+   5.15,
    "Continue with Google,"
   ],
   [
-   4.68,
-   6.14,
+   5.15,
+   6.78,
    "or just use your email."
   ],
   [
-   6.47,
-   7.89,
+   7.12,
+   8.69,
    "It's a quick, simple step."
   ],
   [
-   8.44,
-   10.58,
+   9.24,
+   11.61,
    "Then paste that brief into the box."
   ],
   [
-   11.02,
-   12.26,
+   12.06,
+   13.44,
    "Seen a website you love?"
   ],
   [
-   12.59,
-   14.37,
+   13.77,
+   15.73,
    "Attach a screenshot of it,"
   ],
   [
-   14.37,
-   15.46,
+   15.73,
+   16.96,
    "and ask for that style."
   ],
   [
-   15.9,
-   17.48,
+   17.4,
+   19.17,
    "Tell Lovable not to copy"
   ],
   [
-   17.48,
-   19.66,
+   19.17,
+   21.57,
    "its words, logo or pictures."
   ],
   [
-   20.1,
-   20.76,
+   22.02,
+   22.77,
    "Then send."
   ]
  ],
  "s9": [
   [
-   0,
-   2.12,
+   0.0,
+   2.32,
    "Lovable says a first version"
   ],
   [
-   2.12,
-   3.52,
+   2.32,
+   3.9,
    "takes a few minutes,"
   ],
   [
-   3.52,
-   4.53,
+   3.9,
+   5.04,
    "so we've cut the wait."
   ],
   [
-   6.0,
-   6.79,
+   6.51,
+   7.38,
    "Here it is."
   ],
   [
-   7.53,
-   9.28,
+   8.12,
+   10.16,
    "Our services are there,"
   ],
   [
-   9.28,
-   10.74,
+   10.16,
+   11.69,
    "and so is the phone number."
   ],
   [
-   11.23,
-   13.34,
+   12.18,
+   14.52,
    "And you can see the style we asked for."
   ]
  ],
  "s10": [
   [
-   0,
-   1.14,
+   0.0,
+   1.44,
    "You'll want changes."
   ],
   [
-   1.52,
-   3.59,
+   1.84,
+   4.11,
    "Type them in the chat box on the left,"
   ],
   [
-   3.59,
-   4.31,
+   4.11,
+   4.93,
    "one at a time."
   ],
   [
-   4.83,
-   6.75,
+   5.45,
+   7.57,
    "We'll ask for a short section called"
   ],
   [
-   6.75,
-   8.38,
+   7.57,
+   9.39,
    "What to bring to your first meeting."
   ],
   [
-   9.16,
-   11.55,
+   10.17,
+   12.83,
    "If it asks you a question, just answer it."
   ],
   [
-   12.2,
-   13.04,
+   13.48,
+   14.41,
    "There it is."
   ],
   [
-   13.55,
-   15.92,
+   14.93,
+   17.55,
    "Then switch to the phone view,"
   ],
   [
-   15.92,
-   17.51,
+   17.55,
+   19.21,
    "because clients will open it"
   ],
   [
-   17.51,
-   18.43,
+   19.21,
+   20.34,
    "on their phones."
   ]
  ],
  "s11": [
   [
-   0,
-   2.54,
+   0.0,
+   2.81,
    "Before you publish, read every line."
   ],
   [
-   2.85,
-   5.2,
+   3.13,
+   5.74,
    "Check the names, services and phone number."
   ],
   [
-   5.51,
-   7.76,
+   6.05,
+   8.45,
    "Delete any testimonial or figure"
   ],
   [
-   7.76,
-   8.62,
+   8.45,
+   9.51,
    "you never gave it."
   ],
   [
-   9.04,
-   10.36,
+   9.94,
+   11.39,
    "Send a test message"
   ],
   [
-   10.36,
-   11.7,
+   11.39,
+   12.88,
    "through the contact form,"
   ],
   [
-   11.7,
-   13.26,
+   12.88,
+   14.62,
    "and make sure you can find it."
   ],
   [
-   13.68,
-   16.24,
+   15.04,
+   17.9,
    "Professional bodies have rules for websites,"
   ],
   [
-   16.24,
-   18.22,
+   17.9,
+   20.09,
    "and for advocates they're strict,"
   ],
   [
-   18.22,
-   19.52,
+   20.09,
+   21.53,
    "so check yours first."
   ]
  ],
  "s12": [
   [
-   0,
-   0.76,
+   0.0,
+   0.84,
    "Happy with it?"
   ],
   [
-   1.1,
-   3.25,
+   1.18,
+   3.56,
    "Press Publish, at the top right,"
   ],
   [
-   3.25,
-   4.94,
+   3.56,
+   5.45,
    "check the address, and confirm."
   ],
   [
-   5.85,
-   6.54,
+   6.36,
+   7.72,
    "Your site is live,"
   ],
   [
-   6.54,
-   9.32,
+   7.72,
+   10.22,
    "on a lovable.app address"
   ],
   [
-   9.32,
-   10.84,
+   10.22,
+   11.9,
    "anyone with the link can open."
   ]
  ],
  "s13": [
   [
-   0,
-   2.52,
+   0.0,
+   2.8,
    "In the next video, we'll finish the setup"
   ],
   [
-   2.52,
-   4.29,
+   2.8,
+   4.76,
    "and give it your own web address."
   ],
   [
-   4.86,
-   7.0,
+   5.33,
+   7.72,
    "Grab the prompt from the description,"
   ],
   [
-   7.0,
-   8.11,
+   7.72,
+   8.94,
    "and build yours."
   ],
   [
-   8.57,
-   11.13,
+   9.4,
+   12.25,
    "Follow GrowXQ for the next lesson,"
   ],
   [
-   11.13,
-   13.06,
+   12.25,
+   14.39,
    "and show us your site in the comments."
   ]
  ]

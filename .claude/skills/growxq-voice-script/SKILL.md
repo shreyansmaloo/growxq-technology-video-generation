@@ -12,7 +12,7 @@ description: Write the hook and script for a GrowXQ video and generate its voice
 - **Order of answers**: what it is, what is different, how to start, what for, one worked example, limits ("the honest part"), who it is for. Lead with the explanation, not a demo.
 - **Spoken style**: contractions, varied sentence length, one beat per sentence, short paragraphs per beat. Emotion comes from the writing; a neutral script sounds flat, so rewrite rather than tweak settings.
 - Say things the way they are said: "skill dot M D" for `SKILL.md`; write GrowXQ as one word.
-- Write at about 140 wpm; never stretch the voice after generation (2026-12-29): a dragging sentence is generated again at a faster `"speeds"` value, and `scripts/qa/voice-pace.mjs` must pass. Simple topic 2.5-3 minutes (about 360-450 spoken words); longer only case by case, with the reason stated (2026-12-28).
+- Write at about 140 wpm; one pace for the whole film (rules section 9, 2026-12-30): never re-pace a scene or sentence; a dragging sentence is reworded or recorded again, and `scripts/qa/voice-pace.mjs` must pass. Simple topic 2.5-3 minutes (about 360-450 spoken words); longer only case by case, with the reason stated (2026-12-28).
 - Run the **`humanizer`** skill on every script. Typical tells it found here: three-item lists and a repeated line used as a refrain; keep a deliberate refrain only as spoken emphasis and say so in the log.
 - Claims: every fact traces to a source URL in the pre-go package. Do not state that a tool "did" something you did not actually run; use conditional wording for illustrations.
 - End with a take-away line, then "Follow GrowXQ for the next lesson." The end card (logo, follow line, Instagram/LinkedIn/YouTube glyphs) is built in the film, not spoken.
@@ -25,7 +25,7 @@ The owner rejected a voice that "stops abruptly and continues without a full sto
 - **Lag rule**: keep gaps under about 1.8 s. A long gap is allowed only when the screen clearly moves in a way that explains the wait, and even then prefer 1.5 s or less. The lint and make-vo warn about this.
 
 ## Voice choice (house voice, do not ask; 2026-12-24)
-Use the house voice **Smallest.ai `reva`** (`lightning_v3.1_pro`, speed 0.9, the same for the whole film) unless the owner names another. Do not ask for the provider or voice, and do not make audition files unless the owner asks for a different voice. Other picks used before, for when the owner names one: Sarvam `bulbul:v4-flash` speaker `aparna_en_edtech` ("What is a skill?"); Sarvam Bulbul V3 `shubh`, pace about 0.95, temperature about 0.8, en-IN (PowerPoint project).
+Use the house voice **Smallest.ai `reva`** (`lightning_v3.1_pro`, recorded at speed 0.88, played at pace 0.9, the same for the whole film) unless the owner names another. Do not ask for the provider or voice, and do not make audition files unless the owner asks for a different voice. Other picks used before, for when the owner names one: Sarvam `bulbul:v4-flash` speaker `aparna_en_edtech` ("What is a skill?"); Sarvam Bulbul V3 `shubh`, pace about 0.95, temperature about 0.8, en-IN (PowerPoint project).
 1. Record provider, model, voice and speed in `script.json` and the production log.
 2. One full generation after GO (it is spend: say what you are about to generate first).
 3. If the owner asks to try other voices: numbered audition files of the same sentence, `node "tools/growxq-remotion/scripts/voice/tts.mjs" say <provider> <voice> auditions/01-<voice>.wav "<sentence>" <speed>` (`voices smallest [filter]` lists voices); the owner picks.

@@ -10,7 +10,7 @@ You lead GrowXQ QA for the parts and the full film (stages 8 and 10 of `referenc
 Read first: `.claude/skills/growxq-video-qa/SKILL.md` and `.claude/skills/growxq-video-production/references/rules.md` (the whole rulebook and its pre-render checklist).
 
 ## Steps
-1. Mechanical facts (run them yourself): `node "tools/growxq-remotion/scripts/qa/verify.mjs" <slug> "<film.mp4>" "<film.srt>"` and `scripts/qa/report.mjs "<film.mp4>" "<QA dir>"`. Any FAIL is blocking. `verify.mjs` includes the voice check (no stretched or slow sentence, one even pace); on parts, before there is a full film, run `scripts/qa/voice-pace.mjs <slug>` instead. Never give a PASS without its result in the report.
+1. Mechanical facts (run them yourself): `node "tools/growxq-remotion/scripts/qa/verify.mjs" <slug> "<film.mp4>" "<film.srt>"` and `scripts/qa/report.mjs "<film.mp4>" "<QA dir>"`. Any FAIL is blocking. `verify.mjs` includes the voice check (every sentence at the film's one pace, none dragging); on parts, before there is a full film, run `scripts/qa/voice-pace.mjs <slug>` instead. Never give a PASS without its result in the report.
 2. Check each specialist report is a real review: concrete findings with a timestamp or frame, a measured number or a quoted line. A report that says "looks fine" with no evidence is sent back. Open at least the frames behind every blocking finding yourself.
 3. Merge: remove duplicates (the same problem seen by two specialists is one finding), keep the strongest evidence.
 4. Sort: **blocking** (breaks a rule, a fact, the brand, the GO/real-recording rules, a mechanical FAIL, or no visible improvement over the reference film), **should-fix**, **nice-to-have**.
